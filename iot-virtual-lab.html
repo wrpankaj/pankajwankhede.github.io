@@ -5,7 +5,7 @@
 <meta name="theme-color" content="#122836"><meta name="description" content="Interactive virtual laboratory for Integration of IoT in Mechanical Systems by Dr. Pankaj Wankhede.">
 <title>IoT Virtual Lab | Dr. Pankaj Wankhede</title>
 <link rel="stylesheet" href="iot-lab.css?v=1">
-<script src="iot-lab-data.js?v=1" defer></script><script src="iot-lab-model.js?v=1" defer></script><script src="iot-lab-app.js?v=1" defer></script>
+<script src="iot-lab-data.js?v=1" defer></script><script src="iot-lab-model.js?v=1" defer></script><script src="iot-lab-app.js?v=2" defer></script>
 </head>
 <body>
 <header class="site-header">
@@ -45,7 +45,7 @@
     <div class="trace"><div class="label">Program execution trace</div><ol id="trace-lines"></ol></div>
   </div><div><div class="graph-title"><span class="label" id="chart-label">Sensor trend</span><span class="label" id="sample-count">0 samples</span></div><canvas id="trend" width="700" height="250" aria-label="Live simulated trend chart"></canvas><div class="serial-head"><span>Serial monitor</span><button id="clear-log">Clear</button></div><pre id="serial" aria-live="off"></pre><button id="record" class="primary wide">Record this observation</button></div></div>
 </section>
-<section id="observations-panel" class="panel hidden"><div class="panelhead"><div><h3>Observation table</h3><p>Test three distinct operating conditions. Simulated observations are not actual equipment data.</p></div><button id="csv" class="secondary">Download CSV</button></div><div class="table-scroll"><table><thead><tr><th>#</th><th>Time (s)</th><th>Input conditions</th><th>Reading</th><th>Output / state</th><th></th></tr></thead><tbody id="obs-body"></tbody></table></div><p id="obs-count"></p></section>
+<section id="observations-panel" class="panel hidden"><div class="panelhead"><div><h3>Observation table</h3><p>Record three operating tests. Simulated observations are not actual equipment data.</p></div><button id="csv" class="secondary">Download CSV</button></div><div class="table-scroll"><table><thead><tr><th>#</th><th>Time (s)</th><th>Input conditions</th><th>Reading</th><th>Output / state</th><th></th></tr></thead><tbody id="obs-body"></tbody></table></div><p id="obs-count"></p></section>
 <div class="bottom-nav"><button id="prev-lab" class="secondary">← Previous practical</button><button id="next-lab" class="secondary">Next practical →</button></div>
 </section>
 <section id="project-view" class="hidden">
