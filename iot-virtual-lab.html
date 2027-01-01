@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#122836"><meta name="description" content="Interactive virtual laboratory for Integration of IoT in Mechanical Systems by Dr. Pankaj Wankhede.">
+<title>IoT Virtual Lab | Dr. Pankaj Wankhede</title>
+<link rel="stylesheet" href="iot-lab.css?v=1">
+<script src="iot-lab-data.js?v=1" defer></script><script src="iot-lab-model.js?v=1" defer></script><script src="iot-lab-app.js?v=1" defer></script>
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="index.html"><span class="monogram">PW</span><span>Dr. Pankaj R. Wankhede<small>Mechanical Engineering · SBJITMR, Nagpur</small></span></a>
+  <nav aria-label="Academic resources"><a href="teaching.html">Teaching</a><a href="cad-virtual-classroom.html">CAD</a><a href="cnc-virtual-lab.html">CNC</a><button id="projector">Projector</button></nav>
+</header>
+<section class="hero"><div><div class="eyebrow">B.TECH MECHANICAL ENGINEERING · SEMESTER IV · 2026–27</div>
+<h1>IoT Virtual Lab</h1><p>From mechanical problem to a connected, working prototype.</p></div><div class="hero-facts"><div><strong>10</strong><span>Guided practicals</span></div><div><strong>35</strong><span>Project briefs</span></div><div><strong id="total-progress">0/10</strong><span>Completed</span></div></div></section>
+<div class="layout">
+<aside id="sidebar"><div class="sideheading"><div><h2>Lab sessions</h2><p id="progress-text">0 of 10 completed</p></div><button id="toggle-menu" aria-expanded="false">Browse ▾</button></div>
+<div id="sidebar-inner"><div class="progress"><i id="progress-fill"></i></div><input id="search" type="search" placeholder="Find an experiment…" aria-label="Find an experiment"><div id="lab-list" class="lab-list"></div><button id="projects-button" class="project-nav">35 experiential projects <span>→</span></button><details class="smallinfo"><summary>Assessment scheme</summary><p>Continuous assessment: 25 marks (regular performance and viva 15, individual experiential project 10). Final practical: task 15 + viva 10. Virtual practice is not an official evaluation.</p></details></div>
+</aside>
+<main id="main">
+<section id="lab-view">
+<div class="lab-title"><div><div class="meta"><span id="lab-number"></span><span id="board-badge"></span></div><h2 id="lab-title"></h2><p id="lab-aim"></p></div><button id="share" class="secondary">Copy experiment link</button></div>
+<div class="stepper" id="stepper" aria-label="Experiment stages"></div>
+<div class="workbench" id="workbench">
+  <section class="visual-panel">
+    <div class="panelhead"><div><h3 id="app-title"></h3><p>Mechanical digital twin</p></div><span id="run-badge" class="status"><i></i>Ready</span></div>
+    <canvas id="twin" width="760" height="400" aria-label="Animated mechanical demonstrator"></canvas>
+    <div class="watermark">Educational simulation · Dr. Pankaj Wankhede</div>
+    <div id="process-flow" class="process-flow"></div>
+    <div id="metrics" class="metrics"></div>
+  </section>
+  <section class="interaction-panel">
+    <div class="panelhead"><div><h3 id="stage-title"></h3><p id="stage-subtitle"></p></div><span id="stage-count" class="stage-count"></span></div>
+    <div id="stage-content"></div>
+    <div class="stage-actions"><button class="secondary" id="back">← Back</button><button class="primary" id="advance">Begin wiring →</button></div>
+    <p id="stage-msg" role="status"></p>
+  </section>
+</div>
+<section id="monitor-panel" class="panel hidden">
+  <div class="panelhead"><div><h3>Live instrumentation</h3><p>Change the model conditions, execute the loop, and monitor the result.</p></div><button id="reset-run" class="secondary">Reset run</button></div>
+  <div class="monitor-grid"><div><div id="run-inputs" class="run-inputs"></div>
+    <div class="run-controls"><button id="run" class="primary">▶ Run</button><button id="step-run" class="secondary">+ Step</button><span id="clock" class="clock">t = 0.0 s</span></div>
+    <div id="mock-dashboard" class="dashboard"></div>
+    <div class="trace"><div class="label">Program execution trace</div><ol id="trace-lines"></ol></div>
+  </div><div><div class="graph-title"><span class="label" id="chart-label">Sensor trend</span><span class="label" id="sample-count">0 samples</span></div><canvas id="trend" width="700" height="250" aria-label="Live simulated trend chart"></canvas><div class="serial-head"><span>Serial monitor</span><button id="clear-log">Clear</button></div><pre id="serial" aria-live="off"></pre><button id="record" class="primary wide">Record this observation</button></div></div>
+</section>
+<section id="observations-panel" class="panel hidden"><div class="panelhead"><div><h3>Observation table</h3><p>Test three distinct operating conditions. Simulated observations are not actual equipment data.</p></div><button id="csv" class="secondary">Download CSV</button></div><div class="table-scroll"><table><thead><tr><th>#</th><th>Time (s)</th><th>Input conditions</th><th>Reading</th><th>Output / state</th><th></th></tr></thead><tbody id="obs-body"></tbody></table></div><p id="obs-count"></p></section>
+<div class="bottom-nav"><button id="prev-lab" class="secondary">← Previous practical</button><button id="next-lab" class="secondary">Next practical →</button></div>
+</section>
+<section id="project-view" class="hidden">
+<div class="lab-title"><div><div class="meta"><span>EXPERIENTIAL LEARNING · 10 MARKS</span></div><h2>Mechanical engineering project bank</h2><p>35 individual project briefs. Select your assigned project and plan the prototype before building it in the laboratory.</p></div><button id="return-lab" class="secondary">← Return to practicals</button></div>
+<div class="panel"><div class="project-tools"><input type="search" id="project-search" placeholder="Search project, application or hardware…" aria-label="Search projects"><select id="project-category" aria-label="Filter domain"><option value="">All domains</option><option>Production</option><option>Maintenance</option><option>Thermal</option><option>Fluid</option><option>Automotive</option><option>Energy</option></select></div><div id="project-grid" class="project-grid"></div></div>
+<div class="panel" id="project-detail"></div>
+<div class="panel"><h3>Assessment micro-rubric · 10 marks</h3><div class="table-scroll"><table><thead><tr><th>Criterion</th><th>2 marks</th><th>1 mark</th><th>0 marks</th></tr></thead><tbody>
+<tr><td>Problem and design</td><td>Measurable objective and sound design</td><td>Partial objective or design</td><td>Missing or incorrect</td></tr>
+<tr><td>Hardware</td><td>Correct, safe interfacing</td><td>Partial safe assembly</td><td>No usable safe circuit</td></tr>
+<tr><td>Programming</td><td>Working logic and prototype</td><td>Partial execution</td><td>No meaningful execution</td></tr>
+<tr><td>Testing and analysis</td><td>Three tests, evidence, improvement</td><td>Incomplete testing or analysis</td><td>No credible evidence</td></tr>
+<tr><td>Report and viva</td><td>Clear report, independent explanation</td><td>Partial report or explanation</td><td>No report or understanding</td></tr>
+</tbody></table></div><p class="note">The bank provides briefs, not complete project solutions. Physical projects require actual measurements and faculty-approved equipment.</p></div>
+</section>
+<footer><p>Integration of IoT in Mechanical Systems · N-SECME402P (lab manual) · Semester IV · Department of Mechanical Engineering, SBJITMR, Nagpur.</p><p>All experiments run in this browser as educational simulations. No physical device, real network, cloud API, full Arduino compiler, or MicroPython interpreter is connected. Program loading checks supported scaffold edits only. Records stay on this device. Do not use modeled outputs as certified machine protection or actual test evidence.</p></footer>
+</main></div>
+<div id="toast" role="status" hidden></div><noscript>Please enable JavaScript to use the virtual laboratory.</noscript>
+</body></html>
