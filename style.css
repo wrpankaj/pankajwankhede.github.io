@@ -109,3 +109,6 @@ section[id]{scroll-margin-top:90px}.page-hero .btn.outline{border-color:#c4dceb;
 .lab-start{background:#efbc69;color:#192638}.lab-start:hover{background:#ffcf83;color:#192638}
 .lab-launch-detail{display:grid;grid-template-columns:1fr;gap:13px;border-left:1px solid #ffffff39;padding-left:30px}.lab-launch-stat{display:flex;flex-direction:column}.lab-launch-stat strong{font-size:1.35rem;line-height:1.28;color:#ffe0a6}.lab-launch-stat span{color:#d2e7ec;font-size:.88rem}
 @media(max-width:760px){.lab-launch{grid-template-columns:1fr;padding:25px;gap:22px}.lab-launch-detail{border-left:none;border-top:1px solid #ffffff39;padding:18px 0 0;grid-template-columns:repeat(3,1fr);gap:10px}.lab-launch-stat strong{font-size:1.05rem}.lab-launch-stat span{font-size:.75rem}}
+
+/* Keep both virtual learning links visible in the desktop navigation. */
+@media(min-width:1221px){.nav{gap:1px}.nav a{font-size:.82rem;padding:8px 5px}}
