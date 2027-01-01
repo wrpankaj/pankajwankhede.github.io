@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#102635">
+<meta name="description" content="Interactive CAD classroom for B.Tech Mechanical Engineering, Semester VI. 45 lectures, engineering simulations, worked calculations and practice.">
+<title>CAD Virtual Classroom | Dr. Pankaj Wankhede</title>
+<link rel="stylesheet" href="cad-classroom.css?v=1">
+<script src="cad-lessons.js?v=1" defer></script>
+<script src="cad-engines.js?v=1" defer></script>
+<script src="cad-classroom.js?v=1" defer></script>
+</head>
+<body>
+<a class="skip" href="#lesson-title">Skip to lesson</a>
+<header class="top">
+  <a href="index.html" class="brand"><span class="brand-mark" aria-hidden="true">PW</span><span>Dr. Pankaj R. Wankhede<small>Mechanical Engineering · SBJITMR, Nagpur</small></span></a>
+  <nav class="toplinks" aria-label="Main navigation"><a href="teaching.html">Teaching</a><a href="cnc-virtual-lab.html">CNC Lab</a><button id="projector" type="button">⛶ Projector</button></nav>
+</header>
+<section class="course-head">
+  <div><span class="course-label">N-PCCME601T · B.TECH SEM VI · 2026–27</span><h1>CAD Virtual Classroom</h1><p>Explore, calculate and visualize computer-aided design.</p></div>
+  <div class="course-stats"><span><b>06</b><small>Units</small></span><span><b>45</b><small>Sessions</small></span><span><b id="percent">0%</b><small>Complete</small></span></div>
+</section>
+<div class="progress-track"><div id="progress-bar"></div></div>
+<div class="layout">
+  <aside id="sidebar">
+    <div class="sidebar-head"><h2>Course sessions</h2><p id="progress-label">0 / 45 completed</p><button id="browse" class="mobile-only" type="button" aria-expanded="false">Browse sessions ▾</button></div>
+    <div id="session-browser">
+      <label class="sr-only" for="search">Search sessions</label><input id="search" type="search" placeholder="Search lessons…" autocomplete="off">
+      <div id="unit-nav" aria-label="Units and sessions"></div>
+      <details class="assessment"><summary>Assessment plan</summary><p>TAE-I: Experiential Learning (ABL), 10 marks, following Unit III.</p><p>TAE-II: Technical Poster, 5 marks, following Unit IV.</p><p>TAE-III: Industry Expert Assessment, 5 marks, following Unit V.</p><p>CAE-I: Units I–III. CAE-II: Units IV–VI. Dates as per institute schedule. Virtual self-assessment is practice only.</p></details>
+      <p class="sidebar-note">Dates follow the 45-slot plan. Republic Day and other institutional holidays require approved make-up arrangements.</p>
+    </div>
+  </aside>
+  <main id="main">
+    <section class="lesson-head">
+      <div class="lesson-meta"><span id="unit-tag" class="tag"></span><span id="lecture-number"></span><span id="lecture-date"></span></div>
+      <h2 id="lesson-title" tabindex="-1"></h2>
+      <p id="objective"></p>
+      <div class="lesson-actions"><button id="prev" type="button">← Previous</button><button id="next-lesson" type="button">Next session →</button><button id="share" type="button">Copy lesson link</button></div>
+    </section>
+    <section class="panel lab-panel">
+      <div class="panel-head"><div><h3>Interactive demonstration</h3><p>Change the inputs and animate the result.</p></div><button id="reset" type="button">Reset inputs</button></div>
+      <div class="lab-grid">
+        <div class="viewport">
+          <div class="canvas-wrap"><canvas id="sim" width="800" height="440" aria-label="Interactive engineering diagram"></canvas><span class="watermark">Dr. Pankaj Wankhede</span></div>
+          <div class="playback" aria-label="Animation controls">
+            <button id="back-step" type="button" title="Previous animation step">− Step</button><button class="primary" id="play" type="button">▶ Play</button><button id="forward-step" type="button">+ Step</button>
+            <label for="speed" class="speed-label">Speed<select id="speed"><option value=".5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option></select></label>
+          </div>
+          <label for="phase" class="phase-label">Animation progress <span id="phase-value">100%</span></label><input type="range" id="phase" min="0" max="100" value="100" step="1">
+        </div>
+        <div class="control-panel"><h4>Parameters</h4><div id="controls"></div></div>
+      </div>
+      <div id="sim-error" class="error" hidden></div>
+      <div class="metrics" id="metrics"></div><p id="simulation-detail" class="simulation-detail"></p>
+      <details id="calculation-details" open><summary>Computed values and matrices</summary><div id="results"></div></details>
+    </section>
+    <div class="lesson-columns">
+      <section class="panel"><h3>Concept and equations</h3><p id="concept"></p><div class="formula" id="formula"></div><p id="co" class="small"></p></section>
+      <section class="panel task"><h3>Practice activity</h3><p id="activity"></p><label for="notes">Your observation / calculation (saved on this device)</label><textarea id="notes" rows="3" placeholder="Write your result or observation…"></textarea></section>
+    </div>
+    <section class="panel quiz-panel"><h3>Quick self-check</h3><p id="question"></p><form id="quiz"><fieldset id="answers"><legend class="sr-only">Choose an answer</legend></fieldset><button class="primary" type="submit">Check answer</button><p id="feedback" aria-live="polite"></p></form><button id="complete" type="button" class="complete-btn">Mark session complete</button></section>
+    <footer><p>Source: revised N-PCCME601T syllabus and 2026–27 teaching plan, SBJITMR. Educational demonstrations using simplified mathematical models; not production CAD/FEA software or design certification. Progress and notes are local to this device.</p><p>Dr. Pankaj R. Wankhede · Computer Aided Design</p></footer>
+  </main>
+</div>
+<div id="toast" role="status" aria-live="polite" hidden></div>
+<noscript>Enable JavaScript to use the interactive classroom.</noscript>
+</body>
+</html>
