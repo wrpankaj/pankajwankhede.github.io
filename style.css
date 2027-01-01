@@ -6,3 +6,18 @@
 @media(max-width:960px){.nav-row{min-height:68px}.menu{display:block}.nav{display:none;position:absolute;top:68px;left:0;right:0;background:#fff;border-bottom:1px solid var(--line);padding:12px 22px;box-shadow:0 12px 18px #172c3b12;justify-content:flex-start;flex-direction:column;align-items:stretch}.nav.open{display:flex}.nav a{padding:12px}.hero-grid{gap:32px;min-height:440px}.grid{grid-template-columns:repeat(2,1fr)}.section{padding:56px 0}.facts{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:640px){.wrap{width:calc(100% - 32px)}.hero-grid,.split,.grid,.grid.two{grid-template-columns:1fr;gap:22px}.hero-grid{padding:48px 0}.hero-panel{padding:24px}.hero-panel .initials{width:72px;height:72px;margin-bottom:17px}.section{padding:45px 0}.page-hero>.wrap{padding:43px 0}.facts{gap:20px 12px;padding:23px 0}.fact{padding-left:12px}.fact strong{font-size:1.2rem}.publication{grid-template-columns:1fr;gap:4px}.card{padding:23px}.callout{display:block;padding:28px}.callout .btn{margin-top:20px}.footer .wrap{gap:12px}.footer-links{gap:12px}.control{min-width:100%}.metric-row{grid-template-columns:1fr 1fr}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+
+/* Professional portrait and scholarly profile components */
+.hero-grid{grid-template-columns:1.35fr .8fr;min-height:580px;padding:52px 0;gap:50px}
+.hero-panel{max-width:380px;justify-self:end;width:100%;padding:15px;text-align:left}
+.profile-photo{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 40%;border-radius:12px;margin-bottom:17px}
+.hero-panel h3,.hero-panel p{padding-inline:10px}.hero-panel h3{margin-bottom:5px}.hero-panel p{padding-bottom:10px;font-size:.91rem;}
+.hero-profiles,.profile-links,.footer-profiles{display:flex;flex-wrap:wrap;gap:8px 12px;margin-top:20px}
+.hero-profiles a,.footer-profiles a{color:#cfe3e5;font-size:.85rem;line-height:1.55;border-bottom:1px solid #90b4ba}
+.profile-links a{background:#e8f3f2;border:1px solid #c9dfde;border-radius:7px;padding:7px 12px;font-size:.9rem;font-weight:700}
+.profile-bio{display:flex;gap:20px;align-items:center}.bio-photo{width:45%;max-width:170px;height:auto;border-radius:10px}
+.profile-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:15px}.profile-card{border:1px solid var(--line);background:white;padding:20px;border-radius:12px;display:flex;flex-direction:column;gap:5px}.profile-card:hover{border-color:var(--accent);text-decoration:none}.profile-card strong{font-size:1.1rem}.profile-card span{color:var(--muted);font-size:.9rem;overflow-wrap:anywhere}
+.email-list{display:grid;gap:12px;margin-top:25px}.email-list>div{border-top:1px solid var(--line);padding-top:14px}.email-list strong,.email-list a{display:block}.email-list a{overflow-wrap:anywhere}
+.publication .tags{margin:10px 0 4px}.publication .card-link{margin-top:10px}.publication h3{font-size:1.14rem;line-height:1.4}.footer-profiles{gap:9px}
+@media(max-width:960px){.hero-grid{gap:26px;min-height:0}}
+@media(max-width:640px){.hero-grid{grid-template-columns:1fr;gap:26px;padding:40px 0}.hero-panel{justify-self:center;max-width:290px}.hero-panel .profile-photo{aspect-ratio:4/5}.profile-grid{grid-template-columns:1fr}.profile-bio{align-items:center}.hero-profiles{margin-top:16px}}
