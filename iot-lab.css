@@ -2,3 +2,76 @@
 @media(max-width:1120px){.layout{grid-template-columns:226px minmax(0,1fr)}main{padding:17px}.workbench{grid-template-columns:1fr}.visual-panel canvas{max-height:450px;object-fit:contain}.stepper{grid-template-columns:repeat(3,minmax(0,1fr))}.project-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:760px){.site-header{padding:10px 12px;display:flex;align-items:flex-start;flex-wrap:wrap;gap:8px}.brand{font-size:14px}.monogram{width:33px;height:33px}.brand small{font-size:10px}.site-header nav{gap:12px;font-size:12px}.hero{display:block;padding:17px 14px}.hero h1{font-size:32px}.hero p{font-size:13px}.hero-facts{margin-top:16px;gap:7px}.hero-facts div{padding:0 12px}.hero-facts strong{font-size:20px}.hero-facts span{font-size:10px}.layout{display:block}.layout aside{padding:10px 12px;border-right:0;border-bottom:1px solid var(--line)}.sideheading h2{font-size:14px}#toggle-menu{display:block;padding:7px 9px}.layout #sidebar-inner{display:none}.layout aside.open #sidebar-inner{display:block}.lab-list{max-height:310px;overflow:auto}main{padding:12px 10px}.lab-title{display:block}.lab-title #share{margin-top:9px;font-size:11px}.lab-title h2{font-size:25px}.stepper{grid-template-columns:repeat(3,minmax(0,1fr));gap:4px}.step-btn{font-size:10px;padding:7px 4px}.step-btn span{width:19px;height:19px}.workbench{grid-template-columns:minmax(0,1fr);gap:10px}.monitor-grid{grid-template-columns:1fr}.panelhead{padding:12px 12px 10px}.panelhead h3{font-size:16px}.interaction-panel #stage-content{padding:12px}.panel{padding:12px}.metric b{font-size:15px}.project-tools{grid-template-columns:1fr}.project-grid{grid-template-columns:1fr 1fr}.project-plan-grid{grid-template-columns:1fr}.project-card{min-height:112px}.projector .layout aside{display:none}.visual-panel canvas{max-height:none}.wire-row{grid-template-columns:1fr minmax(95px,.8fr)}}
 @media(max-width:380px){.project-grid{grid-template-columns:1fr}.hero-facts div{padding:0 7px}.metrics{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+
+/* Industrial navy + safety orange. Signal colours remain semantic in the digital twins. */
+:root{
+  --ink:#142942;--sub:#4d6075;--nav:#0e2037;--nav2:#213b5d;
+  --teal:#9c4109;--teal2:#ef8c40;--blue:#244e86;--paper:#edf1f7;
+  --line:#ccd6e3;--card:#fff;--amber:#e6952d;--red:#b52e42;
+  --primary:#a94208;--primary-hover:#873505;--accent-soft:#fff0e1;
+  --blue-soft:#e8effa;--blue-ink:#254e82;--on-navy:#f7fafc
+}
+body{background:var(--paper)}
+.site-header{background:var(--nav);border-color:#253d58;color:var(--on-navy)}
+.brand small{color:#c3d2e4}
+.monogram{background:#f7a353;color:#19263a;border:1px solid #ffc487}
+.site-header nav{color:#dfe9f5}
+.site-header nav a:hover{color:#ffbd85}
+.site-header nav button{background:#233b55;color:#fff;border-color:#5c7691}
+.site-header nav button:hover{background:#405c7a;border-color:#f7a353}
+.hero{background:linear-gradient(112deg,#18314f 0%,#244c78 65%,#315f8d 100%);border-bottom:4px solid #ec8e3f}
+.eyebrow{color:#ffd1a7}
+.hero p{color:#dce8f4}
+.hero-facts div{border-left-color:#7092b4}
+.hero-facts strong{color:#fff}
+.hero-facts span{color:#e1eaf5}
+aside{background:#f9fbfe;border-right-color:var(--line)}
+.progress{background:#dce4f0}
+.progress i{background:linear-gradient(90deg,#ab440c,#e68b3e)}
+button:hover{border-color:#b6531e;background:#fff3e8}
+button:focus-visible,a:focus-visible,input:focus-visible,select:focus-visible,textarea:focus-visible{outline-color:#2268b8}
+input,select,textarea{border-color:#bccbdb;background:#fff}
+input[type=range],.answer input{accent-color:#a94208}
+.lab-item strong{color:#546b86}
+.lab-item.active{background:#ffebd9;border-color:#c35b1a;color:#78330d;box-shadow:inset 3px 0 0 #ba500e}
+.lab-item.active strong{color:#88400f}
+.lab-item b{color:#19724d}
+.project-nav{background:#213b5d;color:white;border-color:#213b5d}
+.project-nav:hover{background:#304e74;border-color:#eb9949}
+.meta span{color:#773907;background:#ffe8cf}
+.meta span+span{color:#30517a;background:#e1ebf8}
+.step-btn span{border-color:#bbc9db}
+.step-btn.current{background:var(--primary);border-color:var(--primary);color:white}
+.step-btn.current span{border-color:#ffdec1}
+.step-btn.passed span{background:#d9f0e4;color:#17603f}
+.visual-panel,.interaction-panel,.panel{box-shadow:0 3px 14px #14294212}
+.status{background:#e9eef6;border-color:#c9d4e3}
+.status i{background:#8295ac}
+.status.live{background:#d8f2e8;color:#186744}
+.status.warn{background:#fff0d7;color:#875512}
+.process-flow span{background:var(--blue-soft);color:#2c5180}
+.process-flow b{color:#8da1b9}
+.metric{background:#eff4fb;border-color:#dae4f0}
+.metric b{color:#254e82}
+.primary{background:var(--primary);color:white;border-color:var(--primary)}
+.primary:hover{background:var(--primary-hover);color:white;border-color:var(--primary-hover)}
+.sectionlabel{color:#8e410e}
+.formula{background:#eaf1fa;border-left-color:#2f619b}
+.checklist li{background:#f4f7fc;border-color:#dfe7f1}
+.checklist li:before{color:#b6531e}
+.safety{background:#fff1dc;border-left-color:#db882e;color:#654315}
+.code-editor{background:#10253c;border-color:#3e5c80;color:#e2eaf6}
+.run-inputs output{color:#92410b}
+.dashboard{background:#f0f5fc;border-color:#d2deec}
+.dashboard .dash-state{color:#204f87}
+.trace li.active{color:#8b3b0b;background:#ffeddc}
+.serial-head{background:#203a59;color:#e9f1f9}
+.serial-head button{color:#e9f1f9;border-color:#6081a2}
+.serial-head button:hover{background:#36577b}
+#serial{background:#101f34;color:#aee6cb}
+th{background:#e5edf8;color:#405a78}
+.project-card span{color:#8e410e}
+.project-card.active{background:#fff0df;border-color:#b85b1c}
+#toast{background:#152c48;color:#fff}
+@media(max-width:760px){.hero{border-bottom-width:3px}.site-header nav{color:#e2eaf5}}
